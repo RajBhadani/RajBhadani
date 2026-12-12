@@ -33,17 +33,17 @@
 
 | # | Project | Description | Tools |
 |---|---|---|---|
-| 🛡️ | [Compression-Aware Deepfake Detector](https://github.com) | Dual-stream (Spatial + 2D DCT Frequency) detector maintaining **0.98 ROC-AUC** under heavy `c40` compression | PyTorch, OpenCV, FFmpeg, Gradio |
-| 😊 | [Facial Expression Recognition](https://github.com) | Real-time 7-class facial emotion classifier using transfer learning and facial region preprocessing | PyTorch, EfficientNet-B0, OpenCV |
-| 🗣️ | [Indic Audio-Visual Sync Starter](https://github.com) | Multilingual Indian speech transcription and normalized lip-aperture tracking pipeline | Python, Bhashini API, MediaPipe |
-| 🛒 | [Customer Segmentation Using K-Means](https://github.com) | Identified customer groups from transaction data to enable personalized marketing | Python, Scikit-learn, Pandas, Matplotlib |
-| 📊 | [E-Commerce Data Insights](https://github.com) | EDA & visual dashboards revealing revenue trends and product performance | Python, Power BI, Excel, Pandas |
-| 📈 | [Sales Forecasting with Linear Regression](https://github.com) | Predicted future sales from historical data to support demand planning | Python, Scikit-learn, Pandas, Matplotlib |
-| 🎓 | [Student Performance Analytics Dashboard](https://github.com) | Interactive dashboard identifying factors affecting academic outcomes | Python, Power BI, Pandas |
-| 🌍 | [Greenhouse Gas Emission Prediction](https://github.com) | Predictive models on environmental datasets for sustainability analysis | Python, ML, Data Visualization |
-| 🦠 | [COVID-19 Data Analysis & Prediction](https://github.com) | Time-series analysis and forecasting of global pandemic case trends | Python, Pandas, Matplotlib, ML |
-| 🔗 | [Social Network Analysis in Public Health](https://github.com) | Applied SNA centrality metrics to reveal hidden health & security relationships | Python, Network Analysis |
-| 🏥 | [Early Stage Diabetes Risk Prediction](https://github.com) | Classification model on patient indicators for early diabetes detection | Python, Scikit-learn, Pandas |
+| 🛡️ | [Compression-Aware Deepfake Detector](https://github.com/RajBhadani/deepfake-detection-compression-robustness) | Dual-stream (Spatial + 2D DCT Frequency) detector maintaining **0.98 ROC-AUC** under heavy `c40` compression | PyTorch, OpenCV, FFmpeg, Gradio |
+| 😊 | [Facial Expression Recognition](https://github.com/RajBhadani/Facial-Expression-Recognition) | Real-time 7-class facial emotion classifier using transfer learning and facial region preprocessing | PyTorch, EfficientNet-B0, OpenCV |
+| 📉 | [Tesla Stock Price Prediction](https://github.com/RajBhadani/Tesla-Prophet) | 90-day TSLA time-series forecasting pipeline reducing RMSE by **77% vs. ARIMA(5,1,0)** (`8.34` vs `36.93`) | Python, Prophet, Statsmodels, yfinance |
+| 🛒 | [Customer Segmentation Using K-Means](https://github.com/RajBhadani/Projects-Data_Science_and_Analytics) | Identified customer groups from transaction data to enable personalized marketing | Python, Scikit-learn, Pandas, Matplotlib |
+| 📊 | [E-Commerce Data Insights](https://github.com/RajBhadani/Projects-Data_Science_and_Analytics) | EDA & visual dashboards revealing revenue trends and product performance | Python, Power BI, Excel, Pandas |
+| 📈 | [Sales Forecasting with Linear Regression](https://github.com/RajBhadani/Projects-Data_Science_and_Analytics) | Predicted future sales from historical data to support demand planning | Python, Scikit-learn, Pandas, Matplotlib |
+| 🎓 | [Student Performance Analytics Dashboard](https://github.com/RajBhadani/Projects-Data_Science_and_Analytics) | Interactive dashboard identifying factors affecting academic outcomes | Python, Power BI, Pandas |
+| 🌍 | [Greenhouse Gas Emission Prediction](https://github.com/RajBhadani/GHG_Emission_Prediction) | Predictive models on environmental datasets for sustainability analysis | Python, ML, Data Visualization |
+| 🦠 | [COVID-19 Data Analysis & Prediction](https://github.com/RajBhadani/Projects-Data_Science_and_Analytics) | Time-series analysis and forecasting of global pandemic case trends | Python, Pandas, Matplotlib, ML |
+| 🔗 | [Social Network Analysis in Public Health](https://github.com/RajBhadani/Social_Network_Analysis-Report) | Applied SNA centrality metrics to reveal hidden health & security relationships | Python, Network Analysis |
+| 🏥 | [Early Stage Diabetes Risk Prediction](https://github.com/RajBhadani/Data_Mining_Project) | Classification model on patient indicators for early diabetes detection | Python, Scikit-learn, Pandas |
 
 
 
@@ -52,6 +52,7 @@
 ## 📜 Certifications
 
 - ✅ **Summer Research Internship Completion Certificate ("Excellent")** — MCA, NIT Kurukshetra *(Sep 2026)*
+- ✅ **GenAI Powered Data Analytics Job Simulation** — Tata via Forage *(May 2026 · ID: `ehqEHZ38gs8rHHYZm`)*
 - ✅ **Facial Expression Recognition with PyTorch** — Coursera *(Mar 2026 · ID: `ZWYY77INRNA8`)*
 - ✅ **Tesla Stock Price Prediction using Facebook Prophet** — Coursera *(Mar 2026 · ID: `RT80HDODAJ79`)*
 - ✅ **Data Analytics & Visualization Job Simulations** — Accenture North America & Tata Group via Forage *(Apr 2025)*
@@ -60,7 +61,6 @@
 - ✅ **Introduction to Jupyter** — 365 Data Science *(Nov 2024 · ID: `CC-5A0DBA406A`)*
 - ✅ **Introduction to Data Science** — Cisco Networking Academy *(Feb 2024)*
 - ✅ **Python with Advanced AI** — Skill India Digital Hub *(Oct 2023)*
-
 ---
 
 ## 📊 GitHub Stats
