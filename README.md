@@ -20,27 +20,11 @@
 
 ## 🛠️ Tech Stack
 
-## 🛠️ Tech Stack
-
-**Deep Learning & Computer Vision**
-
-![PyTorch](https://shields.io)
-![TensorFlow](https://shields.io)
-![OpenCV](https://shields.io)
-![FFmpeg](https://shields.io)
-![MediaPipe](https://shields.io)
-![Gradio](https://shields.io)
-
-**Languages, ML & Data Science**
-
-![Python](https://shields.io)
-![Scikit-learn](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-![SQL](https://shields.io)
-![FastAPI](https://shields.io)
-![Power BI](https://shields.io)
-![Jupyter](https://shields.io)
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| 🧠 **Deep Learning & Vision** | 🔥 **PyTorch** &nbsp;•&nbsp; 🧡 **TensorFlow** &nbsp;•&nbsp; 👁️ **OpenCV** &nbsp;•&nbsp; 🎞️ **FFmpeg** &nbsp;•&nbsp; 📐 **2D DCT** &nbsp;•&nbsp; 🎭 **MediaPipe** |
+| 💻 **Programming & ML** | 🐍 **Python** &nbsp;•&nbsp; ⚙️ **Scikit-learn** &nbsp;•&nbsp; 🐼 **Pandas** &nbsp;•&nbsp; 🔢 **NumPy** &nbsp;•&nbsp; 🗄️ **SQL** |
+| 🚀 **Deployment & BI** | ⚡ **FastAPI** &nbsp;•&nbsp; 🎨 **Gradio** &nbsp;•&nbsp; 📊 **Power BI** &nbsp;•&nbsp; 📓 **Jupyter** &nbsp;•&nbsp; 🌿 **Git** |
 
 
 ---
