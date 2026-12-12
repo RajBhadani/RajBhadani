@@ -1,38 +1,47 @@
 # Hi, I'm Raj Bhadani 👋
 
-**AI/ML Engineer · Machine Learning · Data Science · Python**
+**Computer Vision & AI/ML Engineer · Deepfake Detection · Multimodal AI · Python**
 
-📍 New Delhi, India &nbsp;|&nbsp; 📧 rajbhadani9897@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/raj-bhadani-b4b729258/)
+📍 Gurugram, India &nbsp;|&nbsp; 📧 rajbhadani9897@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/raj-bhadani-b4b729258/)
 
 ---
 
 ## 🧠 About Me
 
-- 🎓 B.Sc. Computer Science @ Deshbandhu College, University of Delhi (2022–2026)
-- 💼 AI/ML Intern @ **Edunet Foundation** (IBM SkillsBuild & Shell-AICTE)
-- 📊 Data Science Intern @ **Tamizhan Skills** (RISE Program)
-- 🏆 Former President, CyberNaut CS Society — led 30-member team, organized SYNTAX'24 tech fest
-- 🌱 Currently deepening expertise in **Generative AI** and **MLOps**
-- 💬 Ask me about: Machine Learning, EDA, Python, Power BI, NLP
+- 🎓 MCA (Hybrid) @ IIT Patna & IIIT Ranchi | B.Sc. Computer Science @ Deshbandhu College, University of Delhi (2022–2026)
+- 🔬 Summer Research Intern @ NIT Kurukshetra ("Excellent" Rating) — Built a Compression-Aware Dual-Stream (Spatial + DCT) Deepfake Detector in PyTorch
+- 💼 AI/ML Intern @ Edunet Foundation (IBM SkillsBuild & Shell-AICTE) & Data Science Intern @ Tamizhan Skills (RISE Program)
+- 🏆 Former President, CyberNaut CS Society — led a 30-member team and organized SYNTAX'24 annual tech fest
+- 🌱 Currently exploring Compression-Robust Computer Vision, Indic Multimodal Pipelines (Bhashini API), and ML Deployment
+- 💬 Ask me about: Computer Vision, PyTorch, Deepfake Detection, Deep Learning, Machine Learning, Python
+
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Tools**
+## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+**Deep Learning & Computer Vision**
 
-**ML & Data Science**
+![PyTorch](https://shields.io)
+![TensorFlow](https://shields.io)
+![OpenCV](https://shields.io)
+![FFmpeg](https://shields.io)
+![MediaPipe](https://shields.io)
+![Gradio](https://shields.io)
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+**Languages, ML & Data Science**
+
+![Python](https://shields.io)
+![Scikit-learn](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+![SQL](https://shields.io)
+![FastAPI](https://shields.io)
+![Power BI](https://shields.io)
+![Jupyter](https://shields.io)
+
 
 ---
 
@@ -40,25 +49,33 @@
 
 | # | Project | Description | Tools |
 |---|---|---|---|
-| 🛒 | [Customer Segmentation Using K-Means](#) | Identified customer groups from transaction data to enable personalized marketing | Python, Scikit-learn, Pandas, Matplotlib |
-| 📊 | [E-Commerce Data Insights](#) | EDA & visual dashboards revealing revenue trends and product performance | Python, Power BI, Excel, Pandas |
-| 📈 | [Sales Forecasting with Linear Regression](#) | Predicted future sales from historical data to support demand planning | Python, Scikit-learn, Pandas, Matplotlib |
-| 🎓 | [Student Performance Analytics Dashboard](#) | Interactive dashboard identifying factors affecting academic outcomes | Python, Power BI, Pandas |
-| 🌍 | [Greenhouse Gas Emission Prediction](#) | Predictive models on environmental datasets for sustainability analysis | Python, ML, Data Visualization |
-| 🦠 | [COVID-19 Data Analysis & Prediction](#) | Time-series analysis and forecasting of global pandemic case trends | Python, Pandas, Matplotlib, ML |
-| 🔗 | [Social Network Analysis in Public Health](#) | Applied SNA centrality metrics to reveal hidden health & security relationships | Python, Network Analysis |
-| 🏥 | [Early Stage Diabetes Risk Prediction](#) | Classification model on patient indicators for early diabetes detection | Python, Scikit-learn, Pandas |
+| 🛡️ | [Compression-Aware Deepfake Detector](https://github.com) | Dual-stream (Spatial + 2D DCT Frequency) detector maintaining **0.98 ROC-AUC** under heavy `c40` compression | PyTorch, OpenCV, FFmpeg, Gradio |
+| 😊 | [Facial Expression Recognition](https://github.com) | Real-time 7-class facial emotion classifier using transfer learning and facial region preprocessing | PyTorch, EfficientNet-B0, OpenCV |
+| 🗣️ | [Indic Audio-Visual Sync Starter](https://github.com) | Multilingual Indian speech transcription and normalized lip-aperture tracking pipeline | Python, Bhashini API, MediaPipe |
+| 🛒 | [Customer Segmentation Using K-Means](https://github.com) | Identified customer groups from transaction data to enable personalized marketing | Python, Scikit-learn, Pandas, Matplotlib |
+| 📊 | [E-Commerce Data Insights](https://github.com) | EDA & visual dashboards revealing revenue trends and product performance | Python, Power BI, Excel, Pandas |
+| 📈 | [Sales Forecasting with Linear Regression](https://github.com) | Predicted future sales from historical data to support demand planning | Python, Scikit-learn, Pandas, Matplotlib |
+| 🎓 | [Student Performance Analytics Dashboard](https://github.com) | Interactive dashboard identifying factors affecting academic outcomes | Python, Power BI, Pandas |
+| 🌍 | [Greenhouse Gas Emission Prediction](https://github.com) | Predictive models on environmental datasets for sustainability analysis | Python, ML, Data Visualization |
+| 🦠 | [COVID-19 Data Analysis & Prediction](https://github.com) | Time-series analysis and forecasting of global pandemic case trends | Python, Pandas, Matplotlib, ML |
+| 🔗 | [Social Network Analysis in Public Health](https://github.com) | Applied SNA centrality metrics to reveal hidden health & security relationships | Python, Network Analysis |
+| 🏥 | [Early Stage Diabetes Risk Prediction](https://github.com) | Classification model on patient indicators for early diabetes detection | Python, Scikit-learn, Pandas |
+
 
 
 ---
 
 ## 📜 Certifications
 
-- ✅ Introduction to Data Science
-- ✅ Fundamental AI Concepts
-- ✅ Python with Advanced AI
-- ✅ Introduction to Generative AI
-- ✅ Introduction to Responsible AI
+- ✅ **Summer Research Internship Completion Certificate ("Excellent")** — MCA, NIT Kurukshetra *(Sep 2026)*
+- ✅ **Facial Expression Recognition with PyTorch** — Coursera *(Mar 2026 · ID: `ZWYY77INRNA8`)*
+- ✅ **Tesla Stock Price Prediction using Facebook Prophet** — Coursera *(Mar 2026 · ID: `RT80HDODAJ79`)*
+- ✅ **Data Analytics & Visualization Job Simulations** — Accenture North America & Tata Group via Forage *(Apr 2025)*
+- ✅ **Introduction to Machine Learning & Fundamental AI Concepts** — Microsoft *(Mar 2025)*
+- ✅ **Introduction to Generative AI, Large Language Models & Responsible AI** — Google *(2024 · IDs: `8308244`, `12867670`, `12868093`)*
+- ✅ **Introduction to Jupyter** — 365 Data Science *(Nov 2024 · ID: `CC-5A0DBA406A`)*
+- ✅ **Introduction to Data Science** — Cisco Networking Academy *(Feb 2024)*
+- ✅ **Python with Advanced AI** — Skill India Digital Hub *(Oct 2023)*
 
 ---
 
@@ -85,4 +102,4 @@
 
 ---
 
-<p align="center"><i>"Building intelligent systems, one model at a time."</i></p>
+<p align="center"><i>"Building compression-resilient computer vision and intelligent systems, one model at a time."</i></p>
